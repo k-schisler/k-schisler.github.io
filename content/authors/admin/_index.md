@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: 🧬 Biological Data Scientist
+role: Biological Data Scientist
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -52,10 +52,10 @@ interests:
   - Forensics & Anthropology
 
 education:
-  - area: MSc Biological Data Sciencec
+  - area: MSc Biological Data Science
     institution: Arizona State University
-    date_start: Fall 2024
-    date_end: Spring 2026
+    date_start: 2024-09-01
+    date_end: 2026-05-13
     summary: |
       In progress ⏳ — Interdisciplinary graduate program that integrates biological research with statistical analysis, data engineering, and computational methods, preparing students for careers in bioinformatics, computational biology, and related fields.
 
@@ -86,7 +86,7 @@ work:
     company_url: ''
     company_logo: ''
     date_start: 2023-06-14
-    date_end: ''
+    date_end: 2025-09-08
     summary: |2-
       Promoted from Analytical Laboratory Technician on 2025-03-16.
 
@@ -197,15 +197,8 @@ languages:
 
 ## About Me
 
-I’m a mosaic of experiences, a scientist at heart, and a data person by design.
+I’m  a scientist at heart, a data person by design, but most importantly, a mosaic of experiences.
 
-My path into biological data science has been shaped by a foundation in forensics and anthropology, a love of books and “nerdy” things, and an enduring curiosity about the patterns hidden beneath the surface of complex systems. I’ve always been drawn to the "why" behind things, whether that’s in human history, molecular biology, or a messy dataset waiting to be untangled.
+My path has been shaped by a foundation in forensics and anthropology, a love of books and “nerdy” things, and an enduring curiosity about the patterns hidden beneath the surface of complex systems. I’ve always been drawn to the "why" behind things, whether that’s in human history, molecular biology, or a messy dataset waiting to be untangled.
 
-Today, I’m pursuing my M.Sc. in Biological Data Science, where I’m building the computational and statistical tools to complement my laboratory background. My work and interests sit at the intersection of biology, data, and real-world impact, particularly in genomics, metagenomics, microbiome science, and health-related data. I’m especially excited by projects that translate biological complexity into actionable insight.
-
-Outside of work and coursework, you’ll usually find me reading, gaming, hiking with my dog, or diving into conversations about emerging tech. I’m always interested in connecting with people working in biotech, environmental data, health analytics — and especially anyone applying data science to archaeology, osteology, or forensic anthropology (if that’s you, we should talk)!
-
-Kaitlyn Schisler is a mosaic of experiences and learnings, from her love of books, stories, and nerdy things, to her worldview shaped by an anthropological educational foundation, and further still her drive to discovery through the patterns yet undiscovered in the patterns data can hide. My interests lie in genomics, metagenomics, and microbiome science, particularly work that bridges data science, biology, and translational impact.🧬 Health & medical data
-🎮 Gaming & tech
-🔬 Biotech & environmental data
-☠️ Anthropological data (If you know anyone using data science in archaeology or osteology, I want to talk to them!)
+My work and interests sit at the intersection of biology, data, and real-world impact, particularly in genomics, metagenomics, microbiome science, and health-related data. I’m especially excited by projects that translate biological complexity into actionable insight.
