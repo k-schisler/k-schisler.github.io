@@ -1,31 +1,47 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Hugo Academic CV Theme</title>
+    <title>Kaitlyn Schisler&#39;s Portfolio Website</title>
     <link>http://localhost:1313/</link>
       <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-    <description>Hugo Academic CV Theme</description>
+    <description>Kaitlyn Schisler&#39;s Portfolio Website</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate>
     <image>
       <url>http://localhost:1313/media/icon_hu_645fa481986063ef.png</url>
-      <title>Hugo Academic CV Theme</title>
+      <title>Kaitlyn Schisler&#39;s Portfolio Website</title>
       <link>http://localhost:1313/</link>
     </image>
     
     <item>
-      <title>Projects</title>
-      <link>http://localhost:1313/projects/</link>
-      <pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/</guid>
+      <title>Microbial Metagenomics &amp; Colorectal Cancer Progression</title>
+      <link>http://localhost:1313/project/data_science/crc_metagenomics/</link>
+      <pubDate>Tue, 21 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/data_science/crc_metagenomics/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>scikit-learn</title>
-      <link>http://localhost:1313/project/</link>
-      <pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/project/</guid>
-      <description>&lt;p&gt;scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.&lt;/p&gt;</description>
+      <title>Houston Geospatial Mapping Analysis: Moving Descision Assistance</title>
+      <link>http://localhost:1313/project/data_science/houston_map/</link>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/data_science/houston_map/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Heart Break &amp; Health: How Relationship Status Affects the Heart</title>
+      <link>http://localhost:1313/project/data_science/nhanes/</link>
+      <pubDate>Tue, 01 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/project/data_science/nhanes/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Data Science Projects</title>
+      <link>http://localhost:1313/data_science/</link>
+      <pubDate>Sun, 19 May 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/data_science/</guid>
+      <description></description>
     </item>
     
     <item>

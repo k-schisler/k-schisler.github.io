@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/2025-03-08-KaitlynSchisler-Resume.pdf
+        url: uploads/Kaitlyn_Schisler_Resume.pdf
     design:
       css_class: dark
       background:
