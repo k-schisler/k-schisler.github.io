@@ -4,24 +4,36 @@
   #   The weight parameter defines the order that the links will appear in.
 
 main:
-  - name: Bio
+  - name: Biography
     url: /
     weight: 10
+
+  - name: Experience
+    url: /experience/
+    weight: 11
+
+  - name: Projects
+    url: /project/
+    weight: 12
+
+  - name: Data Science
+    parent: Projects
+    url: /data_science/
+    weight: 13
+
+  - name: Science Communication
+    parent: Projects
+    url: /research_communication/
+    weight: 14
+
   - name: Papers
     url: /#papers
-    weight: 11
+    weight: 15
+
   - name: Talks
     url: /#talks
-    weight: 12
-  - name: News
-    url: /#news
-    weight: 13
-  - name: Experience
-    url: experience/
-    weight: 20
-  - name: Projects
-    url: projects/
-    weight: 30
-  - name: Teaching
-    url: teaching/
-    weight: 40
+    weight: 16
+
+  - name: Contact
+    url: /#contact
+    weight: 17

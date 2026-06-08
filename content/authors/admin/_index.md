@@ -20,12 +20,12 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Laboratory Technician
+role: Biological Data Scientist
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Nice Pak
-    url: https://www.nicepak.com/
+  - name: 
+    url: 
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -52,10 +52,10 @@ interests:
   - Forensics & Anthropology
 
 education:
-  - area: MSc Biological Data Sciencec
+  - area: MSc Biological Data Science
     institution: Arizona State University
-    date_start: Fall 2024
-    date_end: Spring 2026
+    date_start: 2024-09-01
+    date_end: 2026-05-13
     summary: |
       In progress ⏳ — Interdisciplinary graduate program that integrates biological research with statistical analysis, data engineering, and computational methods, preparing students for careers in bioinformatics, computational biology, and related fields.
 
@@ -63,9 +63,9 @@ education:
       - Statistics for Biological Data Science
       - Python for Problem Solving
       - Database Systems and Python
-   # button:
-   #   text: 'Read Thesis'
-   #   url: 'https://example.com'
+    button:
+      text: 'See Capstone GitHub'
+      url: 'https://github.com/chejj/Therayess'
 
   - area: BSc Forensics and Anthropology
     institution: Trent University
@@ -86,7 +86,7 @@ work:
     company_url: ''
     company_logo: ''
     date_start: 2023-06-14
-    date_end: ''
+    date_end: 2025-09-08
     summary: |2-
       Promoted from Analytical Laboratory Technician on 2025-03-16.
 
@@ -161,40 +161,44 @@ languages:
   - name: French
     percent: 50
   - name: Spanish
-    percent: 10
+    percent: 5
 
 # Awards.
 #   Add/remove as many awards below as you like.
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
-awards:
-  - title: Neural Networks and Deep Learning
-    url: https://www.coursera.org/learn/neural-networks-deep-learning
-    date: '2023-11-25'
-    awarder: Coursera
-    icon: coursera
-    summary: |
-      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  - title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-    date: '2023-07-01'
-    awarder: edX
-    icon: edx
-    summary: |
-      Learned:
-      - Synthesize your own blockchain solutions
-      - Gain an in-depth understanding of the specific mechanics of Bitcoin
-      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  - title: 'Object-Oriented Programming in R'
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    certificate_url: https://www.datacamp.com
-    date: '2023-01-21'
-    awarder: datacamp
-    icon: datacamp
-    summary: |
-      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
+#awards:
+#  - title: Neural Networks and Deep Learning
+#    url: https://www.coursera.org/learn/neural-networks-deep-learning
+#    date: '2023-11-25'
+#    awarder: Coursera
+#    icon: coursera
+#    summary: |
+#      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
+#  - title: Blockchain Fundamentals
+#    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
+#    date: '2023-07-01'
+#    awarder: edX
+#    icon: edx
+#    summary: |
+#      Learned:
+#      - Synthesize your own blockchain solutions
+#      - Gain an in-depth understanding of the specific mechanics of Bitcoin
+#      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
+#  - title: 'Object-Oriented Programming in R'
+#    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
+#    certificate_url: https://www.datacamp.com
+#    date: '2023-01-21'
+#    awarder: datacamp
+#    icon: datacamp
+#    summary: |
+#      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
 ---
 
 ## About Me
 
-Chien Shiung Wu is a professor of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+I’m  a scientist at heart, a data person by design, but most importantly, a mosaic of experiences.
+
+My path has been shaped by a foundation in forensics and anthropology, a love of books and “nerdy” things, and an enduring curiosity about the patterns hidden beneath the surface of complex systems. I’ve always been drawn to the "why" behind things, whether that’s in human history, molecular biology, or a messy dataset waiting to be untangled.
+
+My work and interests sit at the intersection of biology, data, and real-world impact, particularly in genomics, metagenomics, microbiome science, and health-related data. I’m especially excited by projects that translate biological complexity into actionable insight.
